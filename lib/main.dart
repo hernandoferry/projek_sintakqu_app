@@ -2,13 +2,10 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
-// import 'package:sintakqu/database/db_helper.dart';
 import 'package:sintakqu/firebase_options.dart';
-import 'package:sintakqu/login.dart';
 import 'package:sintakqu/splash_screen.dart';
 import 'package:sintakqu/theme/app_theme.dart';
 import 'package:sintakqu/theme/theme_controller.dart';
-import 'package:sintakqu/view/home/index_home.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -41,22 +38,23 @@ class MyApp extends StatelessWidget {
           darkTheme: AppTheme.darkTheme,
 
           themeMode: mode, // Menghilangkan banner debug opsional
-          home: FutureBuilder<bool>(
-            future: _inisialisasiAplikasi(),
-            builder: (context, snapshot) {
-              if (snapshot.connectionState == ConnectionState.waiting) {
-                return const SplashScreen();
-              }
+          home: const SplashScreen(),
+          // home: FutureBuilder<bool>(
+          //   future: _inisialisasiAplikasi(),
+          //   builder: (context, snapshot) {
+          //     if (snapshot.connectionState == ConnectionState.waiting) {
+          //       return const SplashScreen();
+          //     }
 
-              // Jika data berhasil diambil dan status login bernilai true
-              if (snapshot.hasData && snapshot.data == true) {
-                return const IndexHome();
-              }
+          //     // Jika data berhasil diambil dan status login bernilai true
+          //     if (snapshot.hasData && snapshot.data == true) {
+          //       return const IndexHome();
+          //     }
 
-              // Jika belum login atau terjadi error, arahkan ke Login screen
-              return const Login();
-            },
-          ),
+          //     // Jika belum login atau terjadi error, arahkan ke Login screen
+          //     return const Login();
+          //   },
+          // ),
         );
       },
     );

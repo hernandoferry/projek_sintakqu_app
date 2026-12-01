@@ -1,7 +1,4 @@
 import 'package:flutter/material.dart';
-// import 'package:sintakqu/database/db_helper.dart';
-// import 'package:sintakqu/login.dart';
-// import 'package:sintakqu/view/home/index_home.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -21,15 +18,16 @@ class _SplashScreenState extends State<SplashScreen> {
             Container(
               height: screenHeight * 1,
               width: 420,
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                 gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
+                  begin: Alignment.topRight,
+                  end: Alignment.bottomLeft,
                   colors: [
-                    Color.fromARGB(255, 227, 242, 253),
-                    Color.fromARGB(255, 187, 222, 251),
+                    Color(0xFF021D39),
+                    Color(0xFF062C58),
+                    Color(0xFF0E478A),
                   ],
-                  stops: const [0.0, 1.0],
+                  stops: [0.0, 0.55, 1.0],
                 ),
               ),
               child: Center(
@@ -37,8 +35,9 @@ class _SplashScreenState extends State<SplashScreen> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Spacer(),
+
                     Image.asset(
-                      "assets/images/icon_dompet.png",
+                      "assets/images/icon_splashsc_new.png",
                       width: 330,
                       height: 330,
                     ),
@@ -47,20 +46,20 @@ class _SplashScreenState extends State<SplashScreen> {
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 24,
-                        color: Color(0xFF181C1E),
+                        color: Colors.white,
                       ),
                     ),
                     SizedBox(height: 8),
                     Text(
                       'Sistem Informasi Catatan Keuangan Keluarga Qu',
-                      style: TextStyle(fontSize: 14, color: Color(0xFF44474E)),
+                      style: TextStyle(fontSize: 14, color: Colors.white),
                     ),
                     Spacer(),
                     Padding(
                       padding: EdgeInsetsGeometry.only(bottom: 14.0),
                       child: Text(
-                        'Versi : Beta',
-                        style: TextStyle(color: Color(0xFF44474E)),
+                        'Versi : 1.0.0',
+                        style: TextStyle(color: Colors.white),
                       ),
                     ),
                     SizedBox(height: 20),
