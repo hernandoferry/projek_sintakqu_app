@@ -3,9 +3,9 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:sintakqu/firebase_options.dart';
-import 'package:sintakqu/splash_screen.dart';
 import 'package:sintakqu/theme/app_theme.dart';
 import 'package:sintakqu/theme/theme_controller.dart';
+import 'package:sintakqu/views/home/presentations/index_home.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -38,7 +38,7 @@ class MyApp extends StatelessWidget {
           darkTheme: AppTheme.darkTheme,
 
           themeMode: mode, // Menghilangkan banner debug opsional
-          home: const SplashScreen(),
+          home: const IndexHome(),
           // home: FutureBuilder<bool>(
           //   future: _inisialisasiAplikasi(),
           //   builder: (context, snapshot) {

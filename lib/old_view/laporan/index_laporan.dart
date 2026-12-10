@@ -4,9 +4,9 @@ import 'package:intl/intl.dart';
 import 'package:sintakqu/helpers/edit_transaksi_helper.dart';
 import 'package:sintakqu/helpers/state_pencarian_helper.dart';
 import 'package:sintakqu/model/transaksi_cloud_model.dart';
+import 'package:sintakqu/old_view/laporan/bulanan_laporan.dart';
+import 'package:sintakqu/old_view/laporan/tahunan_laporan.dart';
 import 'package:sintakqu/services/transaksi_service.dart';
-import 'package:sintakqu/view/laporan/bulanan_laporan.dart';
-import 'package:sintakqu/view/laporan/tahunan_laporan.dart';
 
 class IndexLaporan extends StatefulWidget {
   const IndexLaporan({super.key});

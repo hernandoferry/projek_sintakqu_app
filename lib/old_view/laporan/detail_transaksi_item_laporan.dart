@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
 import 'package:sintakqu/model/transaksi_cloud_model.dart';
+import 'package:sintakqu/old_view/laporan/detail_gambar.dart';
 import 'package:sintakqu/services/transaksi_service.dart';
-import 'package:sintakqu/view/laporan/detail_gambar.dart';
 
 class DetailTransaksiItemLaporan extends StatefulWidget {
   final String transaksiId;

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:sintakqu/view/home/branda.dart';
-import 'package:sintakqu/view/laporan/index_laporan.dart';
-import 'package:sintakqu/view/profile/index_profile.dart';
-import 'package:sintakqu/view/transaksi/transaksi.dart';
+import 'package:sintakqu/old_view/home/branda.dart';
+import 'package:sintakqu/old_view/laporan/index_laporan.dart';
+import 'package:sintakqu/old_view/profile/index_profile.dart';
+import 'package:sintakqu/old_view/transaksi/transaksi.dart';
 
 class IndexHome extends StatefulWidget {
   const IndexHome({super.key});

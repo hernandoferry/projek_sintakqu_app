@@ -4,7 +4,7 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:geocoding/geocoding.dart';
 import 'package:geolocator/geolocator.dart';
-import 'package:sintakqu/view/profile/ganti_password.dart';
+import 'package:sintakqu/old_view/profile/ganti_password.dart';
 
 class Keamanan extends StatefulWidget {
   const Keamanan({super.key});

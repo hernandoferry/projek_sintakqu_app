@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:sintakqu/model/transaksi_cloud_model.dart';
+import 'package:sintakqu/old_view/laporan/detail_transaksi_item_laporan.dart';
 import 'package:sintakqu/services/transaksi_service.dart';
-import 'package:sintakqu/view/laporan/detail_transaksi_item_laporan.dart';
 
 class DetailKategoriLaporan extends StatefulWidget {
   final String namaKategori;

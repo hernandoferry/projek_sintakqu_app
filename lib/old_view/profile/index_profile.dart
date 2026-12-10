@@ -6,12 +6,12 @@ import 'package:image_picker/image_picker.dart';
 // import 'package:sintakqu/database/db_helper.dart';
 import 'package:sintakqu/login.dart';
 import 'package:sintakqu/model/user_model.dart';
+import 'package:sintakqu/old_view/profile/keamanan.dart';
+import 'package:sintakqu/old_view/profile/pengaturan_akun.dart';
+import 'package:sintakqu/old_view/profile/pusat_bantuan.dart';
+import 'package:sintakqu/old_view/profile/tema_aplikasi.dart';
 import 'package:sintakqu/services/firebase_auth_service.dart';
 import 'package:sintakqu/services/firestore_service.dart';
-import 'package:sintakqu/view/profile/keamanan.dart';
-import 'package:sintakqu/view/profile/pengaturan_akun.dart';
-import 'package:sintakqu/view/profile/pusat_bantuan.dart';
-import 'package:sintakqu/view/profile/tema_aplikasi.dart';
 
 class IndexProfile extends StatefulWidget {
   final String defaultImageUrl;
