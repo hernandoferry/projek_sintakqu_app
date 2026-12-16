@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:sintakqu/views/home/presentations/home.dart';
+import 'package:sintakqu/views/profile/presentation/profile.dart';
 import 'package:sintakqu/views/transaksi/presentation/transaksi.dart';
 
 class IndexHome extends StatefulWidget {
@@ -16,7 +17,7 @@ class _IndexHomeState extends State<IndexHome> {
     Home(),
     Transaksi(),
     const Text('laporan'),
-    const Text('profile'),
+    Profile(),
   ];
   @override
   Widget build(BuildContext context) {
