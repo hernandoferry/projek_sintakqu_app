@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:sintakqu/views/home/presentations/home.dart';
+import 'package:sintakqu/views/transaksi/presentation/transaksi.dart';
 
 class IndexHome extends StatefulWidget {
   const IndexHome({super.key});
@@ -12,8 +13,8 @@ class _IndexHomeState extends State<IndexHome> {
   int _currentIndexPage = 0;
 
   final List<Widget> _pages = [
-    const Home(),
-    const Text('transaksi'),
+    Home(),
+    Transaksi(),
     const Text('laporan'),
     const Text('profile'),
   ];
